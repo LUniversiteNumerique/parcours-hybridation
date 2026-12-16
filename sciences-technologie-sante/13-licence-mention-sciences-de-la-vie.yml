@@ -1,10 +1,10 @@
 id: 13
 name: "Licence mention sciences de la vie"
 description: |
-  Les ressources proposées dans ce parcours permettent de <strong>faire acquérir aux 
-  étudiants des compétences scientifiques, techniques et pratiques</strong> dans le champ 
-  des Sciences de la Vie (compréhension du Vivant et de son fonctionnement) grâce à une 
-  formation générale pluridisciplinaire de <strong>haut niveau de connaissances générales 
+  Les ressources proposées dans ce parcours permettent de <strong>faire acquérir aux
+  étudiants des compétences scientifiques, techniques et pratiques</strong> dans le champ
+  des Sciences de la Vie (compréhension du Vivant et de son fonctionnement) grâce à une
+  formation générale pluridisciplinaire de <strong>haut niveau de connaissances générales
   dans tous les secteurs de la biologie</strong>.
 
 years:
@@ -423,7 +423,7 @@ years:
             url: "https://ikigai.games/games/gameDetails/107"
             licence:
               - name: "Tous droits réservés"
-                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/tous-droits-reserves.svg"   
+                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/tous-droits-reserves.svg"
           - name: "La méthodologie documentaire avec le tutoriel CERISE"
             type: "Cours complet"
             volume: "4h"
@@ -902,7 +902,7 @@ years:
         resources:
       - name: "Toxicologie"
         resources:
-          - name: "La mélanine. Structure, toxicité et fraude"
+          - name: "La mélamine. Structure, toxicité et fraude"
             type: "Grain ou élément de cours"
             volume: "30min"
             url: "https://culturesciences.chimie.ens.fr/thematiques/chimie-analytique/analyse-quantitative/la-melamine-structure-toxicite-et-fraude"
