@@ -1,10 +1,10 @@
 id: 5
 name: "Licence mention mécanique"
 description: |
-  Ce parcours type apporte des ressources pour hybrider cette formation principalement orientée 
-  vers la modélisation, la simulation numérique et l’expérimentation en mécanique. Elle met l’accent 
-  sur un ensemble de <strong>connaissances fondamentales en mécanique, mathématiques, informatique, 
-  physique</strong>, nécessaires pour assurer la <strong>pluridisciplinarité qui caractérise cette 
+  Ce parcours type apporte des ressources pour hybrider cette formation principalement orientée
+  vers la modélisation, la simulation numérique et l’expérimentation en mécanique. Elle met l’accent
+  sur un ensemble de <strong>connaissances fondamentales en mécanique, mathématiques, informatique,
+  physique</strong>, nécessaires pour assurer la <strong>pluridisciplinarité qui caractérise cette
   science du mouvement</strong>.
 
 years:
@@ -74,7 +74,7 @@ years:
             url: "https://moodle.luniversitenumerique.fr/course/view.php?id=17"
             licence:
               - name: "Tous droits réservés"
-                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/tous-droits-reserves.svg"   
+                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/tous-droits-reserves.svg"
           - name: "Socle en Mécanique"
             type: "MOOC"
             volume: "10h"
@@ -258,7 +258,7 @@ years:
             url: "https://moodle.luniversitenumerique.fr/course/view.php?id=15"
             licence:
               - name: "Tous droits réservés"
-                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/tous-droits-reserves.svg"   
+                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/tous-droits-reserves.svg"
           - name: "Mathématiques : préparation à l’entrée dans l’enseignement supérieur (pour remise à niveau éventuelle)"
             type: "MOOC"
             volume: "20h"
@@ -398,13 +398,13 @@ years:
                 image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc-sa.eu.svg"
       - name: "Chimie Physique"
         resources:
-          #     - name: "La chimie par le web"
-          #        type: "Cours complet"
-          #        volume: "50h"
-          #        url: "https://ressources.univ-lemans.fr/AccesLibre/UM/Pedago/chimie/01/"
-          #        licence:
-          #          - name: "Citer l'auteur - Pas d’Utilisation Commerciale - Partage dans les Mêmes Conditions"
-          #            image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc-sa.eu.svg"
+          - name: "La chimie par le web"
+            type: "Cours complet"
+            volume: "50h"
+            url: "https://ressources.univ-lemans.fr/AccesLibre/UM/Pedago/chimie/01/"
+            licence:
+              - name: "Citer l'auteur - Pas d’Utilisation Commerciale - Partage dans les Mêmes Conditions"
+                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc-sa.eu.svg"
           - name: "L1: Structure microscopique de la matière"
             type: "Cours complet"
             volume: "50h"
@@ -675,7 +675,7 @@ years:
             url: "https://ikigai.games/games/gameDetails/107"
             licence:
               - name: "Tous droits réservés"
-                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/tous-droits-reserves.svg"   
+                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/tous-droits-reserves.svg"
           - name: "Enquête Darwin, se former à la méthodologie d’analyse de documents iconographiques"
             type: "Module"
             volume: "3h"
@@ -697,13 +697,6 @@ years:
             licence:
               - name: "Citer l'auteur - Pas d’Utilisation Commerciale"
                 image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc.eu.svg"
-          #      - name: "Rechercher de l'information"
-          #        type: "Cours complet"
-          #        volume: "5h15"
-          #        url: "https://uoh.fr/front/noticefr/?uuid=f017d670-b9f5-426e-86e2-52778712857c"
-          #        licence:
-          #          - name: "Citer l'auteur - Pas d’Utilisation Commerciale"
-          #            image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc.eu.svg"
           - name: "Diffuser et valoriser mes travaux et publications (HAL, réseaux sociaux académiques,..)"
             type: "Cours complet"
             volume: "5h"
@@ -1169,7 +1162,7 @@ years:
             url: "http://www.unit.eu/moteur-ressources-educatives-libres/notice/view/unit-ori-wf-1-3335"
             licence:
               - name: "Tous droits réservés"
-                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/tous-droits-reserves.svg"   
+                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/tous-droits-reserves.svg"
           - name: "Physique à main levée – Mécanique des solides"
             type: "Grain ou élément de cours"
             volume: "24min"
@@ -1409,13 +1402,13 @@ years:
             licence:
               - name: "Citer l'auteur - Pas d’Utilisation Commerciale - Partage dans les Mêmes Conditions"
                 image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc-sa.eu.svg"
-          #      - name: "La chimie par le web – Réaction chimique – Thermodynamique (La réaction chimique, thermodynamique chimique, cinétique chimique)"
-          #        type: "Module"
-          #        volume: "5h"
-          #        url: "https://unisciel.org/r/25.9-3070/35/UM/41/15/01/03-Reaction_chimique/co/03-Reaction_chimique_web.html"
-          #        licence:
-          #          - name: "Citer l'auteur - Pas d’Utilisation Commerciale - Partage dans les Mêmes Conditions"
-          #            image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc-sa.eu.svg"
+          - name: "La chimie par le web – Réaction chimique – Thermodynamique (La réaction chimique, thermodynamique chimique, cinétique chimique)"
+            type: "Module"
+            volume: "5h"
+            url: "https://unisciel.org/r/25.9-3070/35/UM/41/15/01/03-Reaction_chimique/co/03-Reaction_chimique_web.html"
+            licence:
+              - name: "Citer l'auteur - Pas d’Utilisation Commerciale - Partage dans les Mêmes Conditions"
+                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc-sa.eu.svg"
           - name: "Cinétique"
             type: "Module"
             volume: "1h"
@@ -1508,7 +1501,7 @@ years:
             url: "https://moodle.luniversitenumerique.fr/course/view.php?id=13"
             licence:
               - name: "Tous droits réservés"
-                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/tous-droits-reserves.svg"   
+                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/tous-droits-reserves.svg"
           - name: "Algorithmique et programmation"
             type: "Module"
             volume: "40h"
@@ -1615,7 +1608,7 @@ years:
             url: "https://moodle.luniversitenumerique.fr/course/view.php?id=15"
             licence:
               - name: "Tous droits réservés"
-                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/tous-droits-reserves.svg"   
+                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/tous-droits-reserves.svg"
           - name: "Outils mathématiques pour la physique"
             type: "Module"
             volume: "24h"
@@ -1734,7 +1727,7 @@ years:
             url: "https://moodle.luniversitenumerique.fr/course/view.php?id=17"
             licence:
               - name: "Tous droits réservés"
-                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/tous-droits-reserves.svg"   
+                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/tous-droits-reserves.svg"
           - name: "Le site à Sido : Mécanique des Solides et des Matériaux"
             type: "Cours complet"
             volume: "3h"
@@ -1942,21 +1935,21 @@ years:
             url: "https://moodle.luniversitenumerique.fr/course/view.php?id=15"
             licence:
               - name: "Tous droits réservés"
-                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/tous-droits-reserves.svg"   
+                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/tous-droits-reserves.svg"
           - name: "Applications linéaires"
             type: "Module"
             volume: "7h"
             url: "http://www.unit.eu/moteur-ressources-educatives-libres/notice/view/unit-ori-wf-1-5397"
             licence:
               - name: "Tous droits réservés"
-                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/tous-droits-reserves.svg"   
+                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/tous-droits-reserves.svg"
           - name: "Méthodes d’intégration"
             type: "Module"
             volume: "5h"
             url: "http://www.unit.eu/moteur-ressources-educatives-libres/notice/view/unit-ori-wf-1-5385"
             licence:
               - name: "Tous droits réservés"
-                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/tous-droits-reserves.svg"   
+                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/tous-droits-reserves.svg"
           - name: "Outils mathématiques pour la physique"
             type: "Module"
             volume: "24h"

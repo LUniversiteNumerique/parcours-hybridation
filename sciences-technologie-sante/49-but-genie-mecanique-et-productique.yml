@@ -1,14 +1,14 @@
 id: 49
 name: "BUT génie mécanique et productique"
 description: |
-  Le B.U.T. Génie Mécanique et Productique (GMP) forme des techniciens généralistes des industries mécaniques, quel que soit le secteur d’activité, 
-  capables d’assurer la mise sur le marché d’un nouveau produit au travers des trois premières étapes de son cycle de vie : conception pour définir le produit, 
+  Le B.U.T. Génie Mécanique et Productique (GMP) forme des techniciens généralistes des industries mécaniques, quel que soit le secteur d’activité,
+  capables d’assurer la mise sur le marché d’un nouveau produit au travers des trois premières étapes de son cycle de vie : conception pour définir le produit,
   industrialisation pour développer les procédés de fabrication et d’assemblage, et enfin organisation industrielle pour organiser des lignes de production.
-  Cette polyvalence permet aux titulaires du diplôme de s’adapter aux évolutions des besoins des entreprises et aux évolutions des métiers futurs. 
-  Ils participent au processus d’ingénierie, du traitement du besoin exprimé à la mise en œuvre de la solution technologique en réponse à ce besoin dans le respect des contraintes de délai, 
-  coût et qualité. Les titulaires d’un B.U.T. GMP exercent des fonctions d’expert métier ou manager de proximité en conception, industria- lisation ou organisation industrielle. 
+  Cette polyvalence permet aux titulaires du diplôme de s’adapter aux évolutions des besoins des entreprises et aux évolutions des métiers futurs.
+  Ils participent au processus d’ingénierie, du traitement du besoin exprimé à la mise en œuvre de la solution technologique en réponse à ce besoin dans le respect des contraintes de délai,
+  coût et qualité. Les titulaires d’un B.U.T. GMP exercent des fonctions d’expert métier ou manager de proximité en conception, industria- lisation ou organisation industrielle.
   Pour ces deux fonctions, ils devront mettre en place des démarches de résolution et d’amélioration dans le domaine du GMP en collaborant avec différents acteurs.
-  A partir de la deuxième année, les étudiants choisissent un parcours leur permettant d’acquérir une compétence complémentaire à celles du tronc commun. 
+  A partir de la deuxième année, les étudiants choisissent un parcours leur permettant d’acquérir une compétence complémentaire à celles du tronc commun.
   Cette compétence est l’occasion d’approfondir leurs connaissances dans un domaine plus spécifique ou de s’ouvrir à un domaine connexe au GMP.
 
 years:
@@ -186,7 +186,7 @@ years:
             url: "https://moodle.luniversitenumerique.fr/course/index.php?categoryid=112"
             licence:
               - name: "Tous droits réservés"
-                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/tous-droits-reserves.svg"   
+                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/tous-droits-reserves.svg"
           - name: "Modèle d’un système : Introduction"
             type: "Grain ou élément de cours"
             volume: "10min"
@@ -387,7 +387,7 @@ years:
             url: "https://ikigai.games/games/gameDetails/107"
             licence:
               - name: "Tous droits réservés"
-                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/tous-droits-reserves.svg"   
+                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/tous-droits-reserves.svg"
           - name: "Le commentaire de source : méthodologie"
             type: "Module"
             volume: "2h"
@@ -409,13 +409,6 @@ years:
             licence:
               - name: "Citer l'auteur - Pas d’Utilisation Commerciale"
                 image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc.eu.svg"
-          #      - name: "Rechercher de l'information"
-          #        type: "Cours complet"
-          #        volume: "5h15"
-          #        url: "https://uoh.fr/front/noticefr/?uuid=f017d670-b9f5-426e-86e2-52778712857c"
-          #        licence:
-          #          - name: "Citer l'auteur - Pas d’Utilisation Commerciale"
-          #            image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc.eu.svg"
           - name: "Diffuser et valoriser mes travaux et publications (HAL, réseaux sociaux académiques,..)"
             type: "Cours complet"
             volume: "5h"

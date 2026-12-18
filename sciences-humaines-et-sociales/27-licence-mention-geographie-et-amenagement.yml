@@ -170,7 +170,7 @@ years:
             url: "https://ikigai.games/games/gameDetails/107"
             licence:
               - name: "Tous droits réservés"
-                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/tous-droits-reserves.svg"   
+                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/tous-droits-reserves.svg"
           - name: "La méthodologie documentaire avec le tutoriel CERISE"
             type: "Cours complet"
             volume: "4h"
@@ -192,13 +192,6 @@ years:
             licence:
               - name: "Citer l'auteur - Pas d’Utilisation Commerciale"
                 image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc.eu.svg"
-          #      - name: "Rechercher de l'information"
-          #        type: "Cours complet"
-          #        volume: "5h15"
-          #        url: "https://uoh.fr/front/noticefr/?uuid=f017d670-b9f5-426e-86e2-52778712857c"
-          #        licence:
-          #          - name: "Citer l'auteur - Pas d’Utilisation Commerciale"
-          #            image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc.eu.svg"
           - name: "Diffuser et valoriser mes travaux et publications (HAL, réseaux sociaux académiques,..)"
             type: "Cours complet"
             volume: "5h"
@@ -554,7 +547,7 @@ years:
             url: "https://uoh.fr/ressources/?fiche=b9c4ab7b-0460-4900-9b01-ef30986100dd"
             licence:
               - name: "Tous droits réservés"
-                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/tous-droits-reserves.svg"   
+                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/tous-droits-reserves.svg"
           - name: "Le développement durable en géographie"
             type: "Grain ou élément de cours"
             volume: "10min"
@@ -847,13 +840,13 @@ years:
                 image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc-nd.eu.svg"
       - name: "Comprendre la géographie urbaine"
         resources:
-          #     - name: "Paris et les banlieues, naissance d’un espace urbain, XIXe-XXe siècles"
-          #       type: "Cours complet"
-          #       volume: "26h"
-          #       url: "https://uoh.fr/front/noticefr/?uuid=66b5e7bf-8be6-4268-9ca6-d120cf9aa76f"
-          #       licence:
-          #         - name: "Citer l'auteur - Pas d’Utilisation Commerciale - Pas de Modification"
-          #           image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc-nd.eu.svg"
+          - name: "Paris et les banlieues, naissance d'un espace urbain - XIXe-XXe siècles: introduction"
+            type: "Cours complet"
+            volume: "26h"
+            url: "https://uoh.fr/ressources/?fiche=2f3da7ec-a707-4f99-b084-de24d8f678f1"
+            licence:
+              - name: "Citer l'auteur - Pas d’Utilisation Commerciale - Pas de Modification"
+                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc-nd.eu.svg"
           - name: "Villes soutenables"
             type: "Grain ou élément de cours"
             volume: "8min"

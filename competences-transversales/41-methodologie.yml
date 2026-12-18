@@ -51,7 +51,7 @@ years:
             url: "https://ikigai.games/games/gameDetails/107"
             licence:
               - name: "Tous droits réservés"
-                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/tous-droits-reserves.svg"   
+                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/tous-droits-reserves.svg"
           - name: "Méthodologie"
             type: "Cours complet"
             volume: "2h30"
@@ -176,13 +176,6 @@ years:
             licence:
               - name: "Citer l'auteur - Pas d’Utilisation Commerciale - Pas de Modification"
                 image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc-nd.eu.svg"
-      #          - name: "Rechercher de l'information"
-      #            type: "Cours complet"
-      #            volume: "5h15"
-      #            url: "https://uoh.fr/front/noticefr/?uuid=f017d670-b9f5-426e-86e2-52778712857c"
-      #            licence:
-      #              - name: "Citer l'auteur - Pas d’Utilisation Commerciale"
-      #                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc.eu.svg"
       - name: "Lecture, prise de notes et synthèse"
         resources:
           - name: "Prendre des notes"
@@ -480,13 +473,6 @@ years:
             licence:
               - name: "Citer l'auteur - Pas d’Utilisation Commerciale"
                 image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc.eu.svg"
-          #          - name: "FOCUS TICE 3 : enseigner et apprendre avec des vidéos"
-          #            type: "Module"
-          #            volume: "25min"
-          #            url: "https://uoh.fr/front/noticefr/?uuid=81430444-2209-49bb-9853-965229e5c54d"
-          #            licence:
-          #              - name: "Citer l'auteur - Pas d’Utilisation Commerciale"
-          #                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc.eu.svg"
           - name: "FOCUS TICE 4 : enseigner autrement en amphi"
             type: "Module"
             volume: "13min"

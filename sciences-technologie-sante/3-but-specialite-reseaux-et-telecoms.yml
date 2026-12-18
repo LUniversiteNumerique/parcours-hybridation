@@ -1,10 +1,10 @@
 id: 3
 name: "BUT spécialité réseaux et télécoms"
 description: |
-  Le titulaire de ce BUT peut constituer ou analyser un cahier des charges, 
-  élaborer ou choisir des solutions techniques et des produits. Il peut aussi 
-  installer et mettre au point des équipements (réseaux, environnements applicatifs, 
-  systèmes d’exploitation) et assurer leur maintenance. Il peut s’agir de 
+  Le titulaire de ce BUT peut constituer ou analyser un cahier des charges,
+  élaborer ou choisir des solutions techniques et des produits. Il peut aussi
+  installer et mettre au point des équipements (réseaux, environnements applicatifs,
+  systèmes d’exploitation) et assurer leur maintenance. Il peut s’agir de
   <strong>réseaux informatiques classiques, à intégration de services, mobiles ou autres</strong>. PARCOURS EN TRAVAUX BUT --> BUT.
 
 years:
@@ -12,13 +12,13 @@ years:
     ue:
       - name: "Réseaux et télécoms"
         resources:
-          #      - name: "Fondamentaux des réseaux"
-          #        type: "Cours complet"
-          #         volume: "5h"
-          #         url: "https://prive.iutenligne.net/c8vPeFPyxc0OvQ5Q/informatique/reseaux/lohier/reseaux_fondamentaux/index.html"
-          #         licence:
-          #           - name: "Citer l'auteur - Pas d’Utilisation Commerciale - Pas de Modification"
-          #             image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc-nd.eu.svg"
+          - name: "Fondamentaux des réseaux"
+            type: "Cours complet"
+            volume: "5h"
+            url: "https://prive.iutenligne.net/c8vPeFPyxc0OvQ5Q/informatique/reseaux/lohier/reseaux_fondamentaux/index.html"
+            licence:
+              - name: "Citer l'auteur - Pas d’Utilisation Commerciale - Pas de Modification"
+                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc-nd.eu.svg"
           - name: "Modulation analogique"
             type: "Module"
             volume: "4h"
@@ -42,20 +42,20 @@ years:
             licence:
               - name: "Citer l'auteur - Pas d’Utilisation Commerciale - Partage dans les Mêmes Conditions"
                 image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc-sa.eu.svg"
-          #     - name: "Représentation de l’information en binaire : les nombres réels"
-          #       type: "Grain ou élément de cours"
-          #       volume: "4h"
-          #       url: "https://prive.iutenligne.net/c8vPeFPyxc0OvQ5Q/informatique/architecture-systeme-d-exploitation/peuch/R2-STI/index.html"
-          #       licence:
-          #         - name: "Citer l'auteur - Pas d’Utilisation Commerciale - Pas de Modification"
-          #           image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc-nd.eu.svg"
-          #     - name: "Représentation de l’information en binaire : les nombres signés/non signés"
-          #       type: "Grain ou élément de cours"
-          #       volume: "4h"
-          #       url: "https://prive.iutenligne.net/c8vPeFPyxc0OvQ5Q/informatique/architecture-systeme-d-exploitation/peuch/binaire/index.html"
-          #       licence:
-          #         - name: "Citer l'auteur - Pas d’Utilisation Commerciale - Pas de Modification"
-          #           image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc-nd.eu.svg"
+          - name: "Représentation de l’information en binaire : les nombres réels"
+            type: "Grain ou élément de cours"
+            volume: "4h"
+            url: "https://prive.iutenligne.net/c8vPeFPyxc0OvQ5Q/informatique/architecture-systeme-d-exploitation/peuch/R2-STI/index.html"
+            licence:
+              - name: "Citer l'auteur - Pas d’Utilisation Commerciale - Pas de Modification"
+                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc-nd.eu.svg"
+          - name: "Représentation de l’information en binaire : les nombres signés/non signés"
+            type: "Grain ou élément de cours"
+            volume: "4h"
+            url: "https://prive.iutenligne.net/c8vPeFPyxc0OvQ5Q/informatique/architecture-systeme-d-exploitation/peuch/binaire/index.html"
+            licence:
+              - name: "Citer l'auteur - Pas d’Utilisation Commerciale - Pas de Modification"
+                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc-nd.eu.svg"
           - name: "Bases de la logique et algèbre de Boole"
             type: "TP, exercice, quiz"
             volume: "2h20"
@@ -301,21 +301,21 @@ years:
             url: "https://moodle.luniversitenumerique.fr/course/view.php?id=11"
             licence:
               - name: "Tous droits réservés"
-                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/tous-droits-reserves.svg"   
+                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/tous-droits-reserves.svg"
           - name: "Analyse 2"
             type: "TP, exercice, quiz"
             volume: "1h"
             url: "https://moodle.luniversitenumerique.fr/course/view.php?id=12"
             licence:
               - name: "Tous droits réservés"
-                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/tous-droits-reserves.svg"   
+                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/tous-droits-reserves.svg"
           - name: "Algèbre 1"
             type: "TP, exercice, quiz"
             volume: "1h"
             url: "https://moodle.luniversitenumerique.fr/course/view.php?id=9"
             licence:
               - name: "Tous droits réservés"
-                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/tous-droits-reserves.svg"   
+                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/tous-droits-reserves.svg"
           - name: "Algèbre linaire 1"
             type: "Cours complet"
             volume: "20h"
@@ -350,7 +350,7 @@ years:
             url: "https://www.fun-campus.fr/fr/cours/astrophysique-i-electromagnetisme/"
             licence:
               - name: "Tous droits réservés"
-                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/tous-droits-reserves.svg"   
+                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/tous-droits-reserves.svg"
           - name: "Espaces vectoriels de dimension finie"
             type: "Module"
             volume: "20h"
@@ -455,7 +455,7 @@ years:
             url: "https://moodle.luniversitenumerique.fr/course/view.php?id=14"
             licence:
               - name: "Tous droits réservés"
-                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/tous-droits-reserves.svg"   
+                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/tous-droits-reserves.svg"
           - name: "Suites et séries numériques"
             type: "TP, exercice, quiz"
             volume: "15min"
@@ -488,20 +488,20 @@ years:
                 image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc-nd.eu.svg"
       - name: "Projet Professionnel Personnalisé"
         resources:
-          #       - name: "Projet professionnel personnalisé"
-          #         type: "Module"
-          #         volume: "2h"
-          #         url: "https://prive.iutenligne.net/ZYhCNdZjX4tWQUvi/projet-personnel-et-professionnel/iquille_allonneau/ppp/index.html"
-          #         licence:
-          #           - name: "Citer l'auteur - Pas d’Utilisation Commerciale - Pas de Modification"
-          #             image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc-nd.eu.svg"
-          #      - name: "Projet professionnel personnalisé : connaissance de soi"
-          #        type: "Module"
-          #        volume: "13h30"
-          #        url: "https://prive.iutenligne.net/ZYhCNdZjX4tWQUvi/projet-personnel-et-professionnel/detemple/ppp-connaissance-soi/seance-ppp-general/index.html"
-          #        licence:
-          #          - name: "Citer l'auteur - Pas d’Utilisation Commerciale - Pas de Modification"
-          #            image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc-nd.eu.svg"
+          - name: "Projet professionnel personnalisé"
+            type: "Module"
+            volume: "2h"
+            url: "https://prive.iutenligne.net/ZYhCNdZjX4tWQUvi/projet-personnel-et-professionnel/iquille_allonneau/ppp/index.html"
+            licence:
+              - name: "Citer l'auteur - Pas d’Utilisation Commerciale - Pas de Modification"
+                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc-nd.eu.svg"
+          - name: "Projet professionnel personnalisé : connaissance de soi"
+            type: "Module"
+            volume: "13h30"
+            url: "https://prive.iutenligne.net/ZYhCNdZjX4tWQUvi/projet-personnel-et-professionnel/detemple/ppp-connaissance-soi/seance-ppp-general/index.html"
+            licence:
+              - name: "Citer l'auteur - Pas d’Utilisation Commerciale - Pas de Modification"
+                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc-nd.eu.svg"
           - name: "Savoir gérer un projet"
             type: "Module"
             volume: "2h"
@@ -605,7 +605,7 @@ years:
             url: "https://ikigai.games/games/gameDetails/107"
             licence:
               - name: "Tous droits réservés"
-                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/tous-droits-reserves.svg"   
+                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/tous-droits-reserves.svg"
           - name: "Le commentaire de source : méthodologie"
             type: "Module"
             volume: "2h"
@@ -627,13 +627,6 @@ years:
             licence:
               - name: "Citer l'auteur - Pas d’Utilisation Commerciale"
                 image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc.eu.svg"
-          #      - name: "Rechercher de l'information"
-          #        type: "Cours complet"
-          #        volume: "5h15"
-          #        url: "https://uoh.fr/front/noticefr/?uuid=f017d670-b9f5-426e-86e2-52778712857c"
-          #        licence:
-          #          - name: "Citer l'auteur - Pas d’Utilisation Commerciale"
-          #            image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc.eu.svg"
           - name: "Diffuser et valoriser mes travaux et publications (HAL, réseaux sociaux académiques,..)"
             type: "Cours complet"
             volume: "5h"
@@ -919,13 +912,13 @@ years:
     ue:
       - name: "Réseaux et télécoms"
         resources:
-          #      - name: "Réseaux de communication industriels"
-          #        type: "Cours complet"
-          #        volume: "20h"
-          #        url: "https://prive.iutenligne.net/2WWd54tX7LVFHwrb/informatique/informatique-industrielle/vrignat/reseauxpviutenligne/index.htm"
-          #        licence:
-          #          - name: "Citer l'auteur - Pas d’Utilisation Commerciale - Pas de Modification"
-          #            image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc-nd.eu.svg"
+          - name: "Réseaux de communication industriels"
+            type: "Cours complet"
+            volume: "20h"
+            url: "https://prive.iutenligne.net/2WWd54tX7LVFHwrb/informatique/informatique-industrielle/vrignat/reseauxpviutenligne/index.htm"
+            licence:
+              - name: "Citer l'auteur - Pas d’Utilisation Commerciale - Pas de Modification"
+                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc-nd.eu.svg"
           - name: "Numérisation des signaux pour l’audiovisuel et la transmission"
             type: "Cours complet"
             volume: "11h"
@@ -963,13 +956,13 @@ years:
                 image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc-nd.eu.svg"
       - name: "Expression – communication"
         resources:
-          #       - name: "Du bilan au stage ou à l’emploi : 4 étapes en formes de fiches"
-          #         type: "Module"
-          #         volume: "4h"
-          #         url: "https://prive.iutenligne.net/ZYhCNdZjX4tWQUvi/expression/dupuis/bilan_stage_emploi/index.html"
-          #         licence:
-          #           - name: "Citer l'auteur - Pas d’Utilisation Commerciale - Pas de Modification"
-          #             image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc-nd.eu.svg"
+          - name: "Du bilan au stage ou à l’emploi : 4 étapes en formes de fiches"
+            type: "Module"
+            volume: "4h"
+            url: "https://prive.iutenligne.net/ZYhCNdZjX4tWQUvi/expression/dupuis/bilan_stage_emploi/index.html"
+            licence:
+              - name: "Citer l'auteur - Pas d’Utilisation Commerciale - Pas de Modification"
+                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc-nd.eu.svg"
           - name: "Rapport ou mémoire de stage"
             type: "Cours complet"
             volume: "3h"
@@ -977,13 +970,13 @@ years:
             licence:
               - name: "Citer l'auteur - Pas d’Utilisation Commerciale - Pas de Modification"
                 image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc-nd.eu.svg"
-          #        - name: "Projet professionnel personnalisé"
-          #          type: "Module"
-          #          volume: "2h"
-          #          url: "https://prive.iutenligne.net/ZYhCNdZjX4tWQUvi/projet-personnel-et-professionnel/iquille_allonneau/ppp/index.html"
-          #           licence:
-          #             - name: "Citer l'auteur - Pas d’Utilisation Commerciale - Pas de Modification"
-          #               image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc-nd.eu.svg"
+          - name: "Projet professionnel personnalisé"
+            type: "Module"
+            volume: "2h"
+            url: "https://prive.iutenligne.net/ZYhCNdZjX4tWQUvi/projet-personnel-et-professionnel/iquille_allonneau/ppp/index.html"
+            licence:
+              - name: "Citer l'auteur - Pas d’Utilisation Commerciale - Pas de Modification"
+                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc-nd.eu.svg"
           - name: "Le stage en entreprise"
             type: "Cours complet"
             volume: "8h"
