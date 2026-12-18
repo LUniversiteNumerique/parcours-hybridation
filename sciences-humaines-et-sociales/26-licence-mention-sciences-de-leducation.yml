@@ -68,7 +68,7 @@ years:
             url: "https://ikigai.games/games/gameDetails/107"
             licence:
               - name: "Tous droits réservés"
-                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/tous-droits-reserves.svg"   
+                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/tous-droits-reserves.svg"
           - name: "La méthodologie documentaire avec le tutoriel CERISE"
             type: "Cours complet"
             volume: "4h"
@@ -104,13 +104,6 @@ years:
             licence:
               - name: "Citer l'auteur - Pas d’Utilisation Commerciale"
                 image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc.eu.svg"
-          #      - name: "FOCUS TICE 3 : enseigner et apprendre avec des vidéos"
-          #        type: "Cours complet"
-          #        volume: "25min"
-          #        url: "https://uoh.fr/front/noticefr/?uuid=81430444-2209-49bb-9853-965229e5c54d"
-          #        licence:
-          #          - name: "Citer l'auteur - Pas d’Utilisation Commerciale"
-          #            image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc.eu.svg"
           - name: "FOCUS TICE 4 : enseigner autrement en amphi"
             type: "Cours complet"
             volume: "13min"
@@ -125,13 +118,6 @@ years:
             licence:
               - name: "Citer l'auteur - Pas d’Utilisation Commerciale"
                 image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc.eu.svg"
-          #      - name: "Rechercher de l'information"
-          #        type: "Cours complet"
-          #        volume: "5h15"
-          #        url: "https://uoh.fr/front/noticefr/?uuid=f017d670-b9f5-426e-86e2-52778712857c"
-          #        licence:
-          #          - name: "Citer l'auteur - Pas d’Utilisation Commerciale"
-          #            image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc.eu.svg"
           - name: "Diffuser et valoriser mes travaux et publications (HAL, réseaux sociaux académiques,..)"
             type: "Cours complet"
             volume: "5h"
@@ -635,20 +621,20 @@ years:
                 image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc-sa.eu.svg"
       - name: "Construire un projet professionnel"
         resources:
-          #      - name: "Projet professionnel personnalisé : connaissance de soi"
-          #       type: "Module"
-          #       volume: "13h30"
-          #       url: "https://prive.iutenligne.net/ZYhCNdZjX4tWQUvi/projet-personnel-et-professionnel/detemple/ppp-connaissance-soi/seance-ppp-general/index.html"
-          #       licence:
-          #       - name: "Citer l'auteur - Pas d’Utilisation Commerciale - Pas de Modification"
-          #         image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc-nd.eu.svg"
-          #      - name: "Projet professionnel personnalisé"
-          #        type: "Module"
-          #        volume: "2h"
-          #        url: "https://prive.iutenligne.net/ZYhCNdZjX4tWQUvi/projet-personnel-et-professionnel/iquille_allonneau/ppp/index.html"
-          #        licence:
-          #          - name: "Citer l'auteur - Pas d’Utilisation Commerciale - Pas de Modification"
-          #            image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc-nd.eu.svg"
+          - name: "Projet professionnel personnalisé : connaissance de soi"
+            type: "Module"
+            volume: "13h30"
+            url: "https://prive.iutenligne.net/ZYhCNdZjX4tWQUvi/projet-personnel-et-professionnel/detemple/ppp-connaissance-soi/seance-ppp-general/index.html"
+            licence:
+              - name: "Citer l'auteur - Pas d’Utilisation Commerciale - Pas de Modification"
+                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc-nd.eu.svg"
+          - name: "Projet professionnel personnalisé"
+            type: "Module"
+            volume: "2h"
+            url: "https://prive.iutenligne.net/ZYhCNdZjX4tWQUvi/projet-personnel-et-professionnel/iquille_allonneau/ppp/index.html"
+            licence:
+              - name: "Citer l'auteur - Pas d’Utilisation Commerciale - Pas de Modification"
+                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc-nd.eu.svg"
           - name: "Découvrir la démarche portfolio"
             type: "Grain ou élément de cours"
             volume: "1min"
@@ -674,7 +660,7 @@ years:
             url: "https://uoh.fr/ressources/?fiche=d6e59383-5539-4bc1-9c13-c444a6a89671"
             licence:
               - name: "Tous droits réservés"
-                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/tous-droits-reserves.svg"   
+                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/tous-droits-reserves.svg"
           - name: "Demain l’université"
             type: "Grain ou élément de cours"
             volume: "1h"
@@ -703,20 +689,20 @@ years:
             licence:
               - name: "Citer l'auteur - Pas d’Utilisation Commerciale - Pas de Modification"
                 image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc-nd.eu.svg"
-          #      - name: "Egalité professionnelle : se former à l’égalité hommes-femmes"
-          #        type: "Grain ou élément de cours"
-          #        volume: "6h"
-          #        url: "https://uoh.fr/front/noticefr/?uuid=49113017-06ee-4750-9dfa-1da5d0b5d68d"
-          #        licence:
-          #          - name: "Citer l'auteur - Pas d’Utilisation Commerciale - Partage dans les Mêmes Conditions"
-          #            image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc-sa.eu.svg"
+          - name: "Egalité professionnelle : se former à l’égalité hommes-femmes"
+            type: "Grain ou élément de cours"
+            volume: "6h"
+            url: "https://moodle.luniversitenumerique.fr/course/section.php?id=351"
+            licence:
+              - name: "Citer l'auteur - Pas d’Utilisation Commerciale - Partage dans les Mêmes Conditions"
+                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc-sa.eu.svg"
           - name: "L’invention de l’accessibilité"
             type: "Grain ou élément de cours"
             volume: "1h20"
             url: "https://uoh.fr/ressources/?fiche=ee0b78ed-7c56-46e8-8bb6-4e687bae62cc"
             licence:
               - name: "Tous droits réservés"
-                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/tous-droits-reserves.svg"   
+                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/tous-droits-reserves.svg"
           - name: "L’école pour tous ? Les défis d’un système éducatif inclusif "
             type: "Grain ou élément de cours"
             volume: "40min"
@@ -732,7 +718,7 @@ years:
             url: "https://ikigai.games/games/gameDetails/103"
             licence:
               - name: "Tous droits réservés"
-                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/tous-droits-reserves.svg"   
+                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/tous-droits-reserves.svg"
           - name: "Enseigner avec le numérique à l’école primaire"
             type: "Module"
             volume: "5h"
@@ -893,20 +879,20 @@ years:
             licence:
               - name: "Citer l'auteur - Pas d’Utilisation Commerciale - Partage dans les Mêmes Conditions"
                 image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc-sa.eu.svg"
-    #     - name: "Projet professionnel personnalisé : connaissance de soi"
-    #        type: "Module"
-    #        volume: "13h30"
-    #        url: "https://prive.iutenligne.net/ZYhCNdZjX4tWQUvi/projet-personnel-et-professionnel/detemple/ppp-connaissance-soi/seance-ppp-general/index.html"
-    #        licence:
-    #          - name: "Citer l'auteur - Pas d’Utilisation Commerciale - Pas de Modification"
-    #            image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc-nd.eu.svg"
-    #      - name: "Projet professionnel personnalisé"
-    #        type: "Module"
-    #        volume: "2h"
-    #        url: "https://prive.iutenligne.net/ZYhCNdZjX4tWQUvi/projet-personnel-et-professionnel/iquille_allonneau/ppp/index.html"
-    #        licence:
-    #          - name: "Citer l'auteur - Pas d’Utilisation Commerciale - Pas de Modification"
-    #            image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc-nd.eu.svg"
+          - name: "Projet professionnel personnalisé : connaissance de soi"
+            type: "Module"
+            volume: "13h30"
+            url: "https://prive.iutenligne.net/ZYhCNdZjX4tWQUvi/projet-personnel-et-professionnel/detemple/ppp-connaissance-soi/seance-ppp-general/index.html"
+            licence:
+              - name: "Citer l'auteur - Pas d’Utilisation Commerciale - Pas de Modification"
+                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc-nd.eu.svg"
+          - name: "Projet professionnel personnalisé"
+            type: "Module"
+            volume: "2h"
+            url: "https://prive.iutenligne.net/ZYhCNdZjX4tWQUvi/projet-personnel-et-professionnel/iquille_allonneau/ppp/index.html"
+            licence:
+              - name: "Citer l'auteur - Pas d’Utilisation Commerciale - Pas de Modification"
+                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc-nd.eu.svg"
 
   - name: "3ème année"
     ue:
@@ -969,7 +955,7 @@ years:
             url: "https://uoh.fr/ressources/?fiche=94c86612-f6ae-4feb-a2c8-1f33fb6fbbd8"
             licence:
               - name: "Tous droits réservés"
-                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/tous-droits-reserves.svg"   
+                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/tous-droits-reserves.svg"
           - name: "Les particularités de la communication"
             type: "Module"
             volume: "2h"
@@ -1022,7 +1008,7 @@ years:
             url: "https://uoh.fr/ressources/?fiche=7bca3dc5-0561-4581-a3ab-67bfb1b5eab2"
             licence:
               - name: "Tous droits réservés"
-                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/tous-droits-reserves.svg"   
+                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/tous-droits-reserves.svg"
           - name: "Méthode notionnelle-fonctionnelle pour l’enseignement des langues"
             type: "Cours complet"
             volume: "1h"
@@ -1037,20 +1023,20 @@ years:
             licence:
               - name: "Citer l'auteur - Pas d’Utilisation Commerciale - Partage dans les Mêmes Conditions"
                 image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc-sa.eu.svg"
-          #      - name: "Projet professionnel personnalisé : connaissance de soi"
-          #        type: "Module"
-          #        volume: "13h30"
-          #        url: "https://prive.iutenligne.net/ZYhCNdZjX4tWQUvi/projet-personnel-et-professionnel/detemple/ppp-connaissance-soi/seance-ppp-general/index.html"
-          #        licence:
-          #          - name: "Citer l'auteur - Pas d’Utilisation Commerciale - Pas de Modification"
-          #            image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc-nd.eu.svg"
-          #      - name: "Projet professionnel personnalisé"
-          #        type: "Module"
-          #        volume: "2h"
-          #        url: "https://prive.iutenligne.net/ZYhCNdZjX4tWQUvi/projet-personnel-et-professionnel/iquille_allonneau/ppp/index.html"
-          #        licence:
-          #          - name: "Citer l'auteur - Pas d’Utilisation Commerciale - Pas de Modification"
-          #            image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc-nd.eu.svg"
+          - name: "Projet professionnel personnalisé : connaissance de soi"
+            type: "Module"
+            volume: "13h30"
+            url: "https://prive.iutenligne.net/ZYhCNdZjX4tWQUvi/projet-personnel-et-professionnel/detemple/ppp-connaissance-soi/seance-ppp-general/index.html"
+            licence:
+              - name: "Citer l'auteur - Pas d’Utilisation Commerciale - Pas de Modification"
+                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc-nd.eu.svg"
+          - name: "Projet professionnel personnalisé"
+            type: "Module"
+            volume: "2h"
+            url: "https://prive.iutenligne.net/ZYhCNdZjX4tWQUvi/projet-personnel-et-professionnel/iquille_allonneau/ppp/index.html"
+            licence:
+              - name: "Citer l'auteur - Pas d’Utilisation Commerciale - Pas de Modification"
+                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc-nd.eu.svg"
           - name: "Découvrir la démarche portfolio"
             type: "Grain ou élément de cours"
             volume: "1min"

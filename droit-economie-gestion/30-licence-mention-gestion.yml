@@ -147,7 +147,7 @@ years:
             url: "http://ressources.aunege.fr/notice/view/aunege-1445"
             licence:
               - name: "Tous droits réservés"
-                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/tous-droits-reserves.svg"   
+                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/tous-droits-reserves.svg"
           - name: "Gestion de projet"
             type: "Cours complet"
             volume: "60h"
@@ -249,7 +249,7 @@ years:
             url: "https://ikigai.games/games/gameDetails/107"
             licence:
               - name: "Tous droits réservés"
-                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/tous-droits-reserves.svg"   
+                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/tous-droits-reserves.svg"
           - name: "La méthodologie documentaire avec le tutoriel CERISE"
             type: "Cours complet"
             volume: "4h"
@@ -271,13 +271,6 @@ years:
             licence:
               - name: "Citer l'auteur - Pas d’Utilisation Commerciale"
                 image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc.eu.svg"
-          #      - name: "Rechercher de l'information"
-          #        type: "Cours complet"
-          #        volume: "5h15"
-          #        url: "https://uoh.fr/front/noticefr/?uuid=f017d670-b9f5-426e-86e2-52778712857c"
-          #        licence:
-          #          - name: "Citer l'auteur - Pas d’Utilisation Commerciale"
-          #            image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc.eu.svg"
           - name: "Diffuser et valoriser mes travaux et publications (HAL, réseaux sociaux académiques,..)"
             type: "Cours complet"
             volume: "5h"
@@ -1043,7 +1036,7 @@ years:
             url: "http://ressources.aunege.fr/notice/view/aunege-1105"
             licence:
               - name: "Tous droits réservés"
-                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/tous-droits-reserves.svg"   
+                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/tous-droits-reserves.svg"
           - name: "Qu’est-ce qu’un leader ?"
             type: "Grain ou élément de cours"
             volume: "7min"
@@ -1071,7 +1064,7 @@ years:
             url: "http://ressources.aunege.fr/notice/view/aunege-1047"
             licence:
               - name: "Tous droits réservés"
-                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/tous-droits-reserves.svg"   
+                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/tous-droits-reserves.svg"
           - name: "Former et développer les compétences : innovation et pilotage"
             type: "MOOC"
             volume: "12h"
@@ -1124,7 +1117,7 @@ years:
             url: "http://ressources.aunege.fr/notice/view/aunege-1177"
             licence:
               - name: "Tous droits réservés"
-                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/tous-droits-reserves.svg"   
+                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/tous-droits-reserves.svg"
           - name: "Stratégie d'entreprise"
             type: "Cours complet"
             volume: "30h"

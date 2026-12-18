@@ -1,10 +1,10 @@
 id: 21
 name: "Licence mention chimie"
 description: |
-  Les ressources proposées ici permettent d’acquérir des <strong>bases théoriques et pratiques solides dans 
-  toutes les disciplines des sciences chimiques</strong>, accompagnées d’une bonne culture scientifique générale 
+  Les ressources proposées ici permettent d’acquérir des <strong>bases théoriques et pratiques solides dans
+  toutes les disciplines des sciences chimiques</strong>, accompagnées d’une bonne culture scientifique générale
   pour une poursuite d’études dans un master de chimie ou une école d’ingénieur.<br>
-  Tous les grands domaines scientifiques (mathématiques, informatique, physique, biologie) y sont abordés, tout en 
+  Tous les grands domaines scientifiques (mathématiques, informatique, physique, biologie) y sont abordés, tout en
   respectant une progression pédagogique de la première année plus généraliste jusqu’à la troisième plus spécialisée en chimie.
 
 years:
@@ -46,7 +46,7 @@ years:
             url: "https://moodle.luniversitenumerique.fr/course/view.php?id=13"
             licence:
               - name: "Tous droits réservés"
-                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/tous-droits-reserves.svg"   
+                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/tous-droits-reserves.svg"
           - name: "Algorithmique et programmation"
             type: "Module"
             volume: "40h"
@@ -552,7 +552,7 @@ years:
             url: "https://moodle.luniversitenumerique.fr/course/view.php?id=17"
             licence:
               - name: "Tous droits réservés"
-                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/tous-droits-reserves.svg"   
+                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/tous-droits-reserves.svg"
           - name: "TD Mécanique"
             type: "TD, étude de cas"
             volume: "10h"
@@ -608,7 +608,7 @@ years:
             url: "https://ikigai.games/games/gameDetails/20"
             licence:
               - name: "Tous droits réservés"
-                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/tous-droits-reserves.svg"   
+                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/tous-droits-reserves.svg"
           - name: "L1: Électrocinétique en régime continu permanent"
             type: "Cours complet"
             volume: "40h"
@@ -690,13 +690,13 @@ years:
             licence:
               - name: "Citer l'auteur - Pas d’Utilisation Commerciale - Partage dans les Mêmes Conditions"
                 image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc-sa.eu.svg"
-          #        - name: "La chimie par le web – La chimie en solution"
-          #          type: "Module"
-          #          volume: "4h"
-          #          url: "https://unisciel.org/r/25.9-3070/35/UM/41/15/01/05-60-en-57/co/05-60_en_57_web.html"
-          #          licence:
-          #            - name: "Citer l'auteur - Pas d’Utilisation Commerciale - Partage dans les Mêmes Conditions"
-          #              image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc-sa.eu.svg"
+          - name: "La chimie par le web – La chimie en solution"
+            type: "Module"
+            volume: "4h"
+            url: "https://unisciel.org/r/25.9-3070/35/UM/41/15/01/05-60-en-57/co/05-60_en_57_web.html"
+            licence:
+              - name: "Citer l'auteur - Pas d’Utilisation Commerciale - Partage dans les Mêmes Conditions"
+                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc-sa.eu.svg"
           - name: "Chimie en solution aqueuse"
             type: "Module"
             volume: "8h"
@@ -718,20 +718,6 @@ years:
             licence:
               - name: "Citer l'auteur - Pas d’Utilisation Commerciale - Partage dans les Mêmes Conditions"
                 image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc-sa.eu.svg"
-          #      - name: "Exercices relatifs au calcul de pH des solutions aqueuses"
-          #        type: "TP, exercice, quiz"
-          #        volume: "1h30"
-          #        url: "https://unisciel.org/r/25.9-3070/35/UM/41/15/01/05-60-en-57/co/32_05-60_en_57_16.html"
-          #        licence:
-          #          - name: "Citer l'auteur - Pas d’Utilisation Commerciale - Partage dans les Mêmes Conditions"
-          #            image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc-sa.eu.svg"
-          #      - name: "Exercices dédiés aux complexes en solution aqueuse"
-          #        type: "TP, exercice, quiz"
-          #        volume: "20min"
-          #        url: "https://unisciel.org/r/25.9-3070/35/UM/41/15/01/05-60-en-57/co/32_05-60_en_57_23.html"
-          #        licence:
-          #          - name: "Citer l'auteur - Pas d’Utilisation Commerciale - Partage dans les Mêmes Conditions"
-          #            image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc-sa.eu.svg"
           - name: "Videochem: bonnes pratiques expérimentales au labo de chimie"
             type: "Grain ou élément de cours"
             volume: "25min"
@@ -770,7 +756,7 @@ years:
             url: "https://ikigai.games/games/gameDetails/107"
             licence:
               - name: "Tous droits réservés"
-                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/tous-droits-reserves.svg"   
+                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/tous-droits-reserves.svg"
           - name: "La méthodologie documentaire avec le tutoriel CERISE"
             type: "Cours complet"
             volume: "4h"
@@ -799,13 +785,6 @@ years:
             licence:
               - name: "Citer l'auteur - Pas d’Utilisation Commerciale"
                 image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc.eu.svg"
-          #      - name: "Rechercher de l'information"
-          #        type: "Cours complet"
-          #        volume: "5h15"
-          #        url: "https://uoh.fr/front/noticefr/?uuid=f017d670-b9f5-426e-86e2-52778712857c"
-          #        licence:
-          #          - name: "Citer l'auteur - Pas d’Utilisation Commerciale"
-          #            image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc.eu.svg"
           - name: "Diffuser et valoriser mes travaux et publications (HAL, réseaux sociaux académiques,..)"
             type: "Cours complet"
             volume: "5h"
@@ -1116,20 +1095,20 @@ years:
     ue:
       - name: "Atomistique"
         resources:
-          #      - name: "La chimie par le web – Atomistique (Structure et propriétés des atomes)"
-          #        type: "Module"
-          #        volume: "2h"
-          #        url: "https://unisciel.org/r/25.9-3070/35/UM/41/15/01/01-Atomistique/co/01-Atomistique_web.html"
-          #        licence:
-          #         - name: "Citer l'auteur - Pas d’Utilisation Commerciale - Partage dans les Mêmes Conditions"
-          #           image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc-sa.eu.svg"
-          #      - name: "Structure et propriétés de l’atome"
-          #        type: "Module"
-          #        volume: "1h"
-          #        url: "https://ressources.univ-lemans.fr/AccesLibre/UM/Pedago/chimie/01/01-Atomistique/co/module_01-Atomistique.html"
-          #        licence:
-          #         - name: "Citer l'auteur - Pas d’Utilisation Commerciale - Partage dans les Mêmes Conditions"
-          #           image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc-sa.eu.svg"
+          - name: "La chimie par le web – Atomistique (Structure et propriétés des atomes)"
+            type: "Module"
+            volume: "2h"
+            url: "https://unisciel.org/r/25.9-3070/35/UM/41/15/01/01-Atomistique/co/01-Atomistique_web.html"
+            licence:
+              - name: "Citer l'auteur - Pas d’Utilisation Commerciale - Partage dans les Mêmes Conditions"
+                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc-sa.eu.svg"
+          - name: "Structure et propriétés de l’atome"
+            type: "Module"
+            volume: "1h"
+            url: "https://ressources.univ-lemans.fr/AccesLibre/UM/Pedago/chimie/01/01-Atomistique/co/module_01-Atomistique.html"
+            licence:
+              - name: "Citer l'auteur - Pas d’Utilisation Commerciale - Partage dans les Mêmes Conditions"
+                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc-sa.eu.svg"
           - name: "Les atomes polyélectroniques"
             type: "Module"
             volume: "2h"
@@ -1153,13 +1132,13 @@ years:
                 image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc-sa.eu.svg"
       - name: "Liaison chimique"
         resources:
-          #    - name: "La chimie par le web – La liaison chimique"
-          #      type: "Module"
-          #      volume: "45h"
-          #      url: "https://unisciel.org/r/25.9-3070/35/UM/41/15/01/02-Liaison_chimique/co/02-Liaison-chimique_web.html"
-          #      licence:
-          #        - name: "Citer l'auteur - Pas d’Utilisation Commerciale - Partage dans les Mêmes Conditions"
-          #          image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc-sa.eu.svg"
+          - name: "La chimie par le web – La liaison chimique"
+            type: "Module"
+            volume: "45h"
+            url: "https://unisciel.org/r/25.9-3070/35/UM/41/15/01/02-Liaison_chimique/co/02-Liaison-chimique_web.html"
+            licence:
+              - name: "Citer l'auteur - Pas d’Utilisation Commerciale - Partage dans les Mêmes Conditions"
+                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc-sa.eu.svg"
           - name: "Les composés de coordination : la liaison chimique dans les complexes"
             type: "Module"
             volume: "5h"
@@ -1276,13 +1255,13 @@ years:
             licence:
               - name: "Citer l'auteur - Pas d’Utilisation Commerciale - Partage dans les Mêmes Conditions"
                 image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc-sa.eu.svg"
-      #        - name: "Nomenclature des composés inorganiques"
-      #          type: "Module"
-      #          volume: "10min"
-      #          url: "https://unisciel.org/r/25.9-3070/35/UM/41/15/01/01-Atomistique/co/32_01-Atomistique_7.html"
-      #          licence:
-      #            - name: "Citer l'auteur - Pas d’Utilisation Commerciale - Partage dans les Mêmes Conditions"
-      #              image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc-sa.eu.svg"
+          - name: "Nomenclature des composés inorganiques"
+            type: "Module"
+            volume: "10min"
+            url: "https://unisciel.org/r/25.9-3070/35/UM/41/15/01/01-Atomistique/co/32_01-Atomistique_7.html"
+            licence:
+              - name: "Citer l'auteur - Pas d’Utilisation Commerciale - Partage dans les Mêmes Conditions"
+                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc-sa.eu.svg"
       - name: "Chimie organique"
         resources:
           - name: "Chimie organique L2"
@@ -1364,13 +1343,13 @@ years:
                 image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc-sa.eu.svg"
       - name: "Cristallographie"
         resources:
-          #        - name: "La chimie par le web – Chimie de l’état solide (L’état solide périodique)"
-          #          type: "Module"
-          #          volume: "5h"
-          #          url: "https://unisciel.org/r/25.9-3070/35/UM/41/15/01/06-Etat_solide/co/06-Etat_solide_web.html"
-          #          licence:
-          #            - name: "Citer l'auteur - Pas d’Utilisation Commerciale - Partage dans les Mêmes Conditions"
-          #              image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc-sa.eu.svg"
+          - name: "La chimie par le web – Chimie de l’état solide (L’état solide périodique)"
+            type: "Module"
+            volume: "5h"
+            url: "https://unisciel.org/r/25.9-3070/35/UM/41/15/01/06-Etat_solide/co/06-Etat_solide_web.html"
+            licence:
+              - name: "Citer l'auteur - Pas d’Utilisation Commerciale - Partage dans les Mêmes Conditions"
+                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc-sa.eu.svg"
           - name: "Structure des solides"
             type: "Module"
             volume: "2h"
@@ -1413,22 +1392,22 @@ years:
             licence:
               - name: "Citer l'auteur - Pas d’Utilisation Commerciale"
                 image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc.eu.svg"
-      #      - name: "La chimie par le web – Cristallographie"
-      #        type: "Grain ou élément de cours"
-      #        volume: "4h"
-      #        url: "https://unisciel.org/r/25.9-3070/35/UM/41/15/01/08-Cristallographie/28.html"
-      #        licence:
-      #          - name: "Citer l'auteur - Pas d’Utilisation Commerciale - Partage dans les Mêmes Conditions"
-      #            image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc-sa.eu.svg"
+          - name: "La chimie par le web – Cristallographie"
+            type: "Grain ou élément de cours"
+            volume: "4h"
+            url: "https://unisciel.org/r/25.9-3070/35/UM/41/15/01/08-Cristallographie/28.html"
+            licence:
+              - name: "Citer l'auteur - Pas d’Utilisation Commerciale - Partage dans les Mêmes Conditions"
+                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc-sa.eu.svg"
       - name: "Oxydoréduction"
         resources:
-          #      - name: "La chimie par le web – La chimie en solution : l’oxydo-réduction"
-          #        type: "Module"
-          #        volume: "1h"
-          #        url: "https://unisciel.org/r/25.9-3070/35/UM/41/15/01/05-60-en-57/co/32_05-60_en_57_5.html"
-          #        licence:
-          #          - name: "Citer l'auteur - Pas d’Utilisation Commerciale - Partage dans les Mêmes Conditions"
-          #            image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc-sa.eu.svg"
+          - name: "La chimie par le web – La chimie en solution : l’oxydo-réduction"
+            type: "Module"
+            volume: "1h"
+            url: "https://unisciel.org/r/25.9-3070/35/UM/41/15/01/05-60-en-57/co/32_05-60_en_57_5.html"
+            licence:
+              - name: "Citer l'auteur - Pas d’Utilisation Commerciale - Partage dans les Mêmes Conditions"
+                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc-sa.eu.svg"
           - name: "L’oxydo-réduction"
             type: "Module"
             volume: "1h"
@@ -1436,20 +1415,20 @@ years:
             licence:
               - name: "Citer l'auteur - Pas d’Utilisation Commerciale - Partage dans les Mêmes Conditions"
                 image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc-sa.eu.svg"
-          #        - name: "Oxydo-réduction : Exercices"
-          #          type: "TP, exercice, quiz"
-          #          volume: "1h"
-          #          url: "https://unisciel.org/r/25.9-3070/35/UM/41/15/01/05-60-en-57/co/32_05-60_en_57_30.html"
-          #          licence:
-          #            - name: "Citer l'auteur - Pas d’Utilisation Commerciale - Partage dans les Mêmes Conditions"
-          #              image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc-sa.eu.svg"
-          #      - name: "Les dosages Redox"
-          #        type: "Grain ou élément de cours"
-          #        volume: "1h"
-          #        url: "https://unisciel.org/r/25.9-3070/35/UM/41/15/01/05-60-en-57/co/32_05-60_en_57_29.html"
-          #        licence:
-          #          - name: "Citer l'auteur - Pas d’Utilisation Commerciale - Partage dans les Mêmes Conditions"
-          #            image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc-sa.eu.svg"
+          - name: "Oxydo-réduction : Exercices"
+            type: "TP, exercice, quiz"
+            volume: "1h"
+            url: "https://unisciel.org/r/25.9-3070/35/UM/41/15/01/05-60-en-57/co/32_05-60_en_57_30.html"
+            licence:
+              - name: "Citer l'auteur - Pas d’Utilisation Commerciale - Partage dans les Mêmes Conditions"
+                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc-sa.eu.svg"
+          - name: "Les dosages Redox"
+            type: "Grain ou élément de cours"
+            volume: "1h"
+            url: "https://unisciel.org/r/25.9-3070/35/UM/41/15/01/05-60-en-57/co/32_05-60_en_57_29.html"
+            licence:
+              - name: "Citer l'auteur - Pas d’Utilisation Commerciale - Partage dans les Mêmes Conditions"
+                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc-sa.eu.svg"
           - name: "Trilogique sem 11 – Introduction à la chimie des solutions – Réactions d’oxydo-réduction"
             type: "Grain ou élément de cours"
             volume: "9min"
@@ -1487,13 +1466,13 @@ years:
             licence:
               - name: "Citer l'auteur - Pas d’Utilisation Commerciale - Partage dans les Mêmes Conditions"
                 image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc-sa.eu.svg"
-          #      - name: "La chimie par le web – Réaction chimique – Thermodynamique (La réaction chimique, thermodynamique chimique, cinétique chimique)"
-          #        type: "Module"
-          #        volume: "5h"
-          #        url: "https://ressources.univ-lemans.fr/AccesLibre/UM/Pedago/chimie/01/03-Reaction_chimique/co/03-Reaction_chimique_web.html"
-          #        licence:
-          #          - name: "Citer l'auteur - Pas d’Utilisation Commerciale - Partage dans les Mêmes Conditions"
-          #            image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc-sa.eu.svg"
+          - name: "La chimie par le web – Réaction chimique – Thermodynamique (La réaction chimique, thermodynamique chimique, cinétique chimique)"
+            type: "Module"
+            volume: "5h"
+            url: "https://ressources.univ-lemans.fr/AccesLibre/UM/Pedago/chimie/01/03-Reaction_chimique/co/03-Reaction_chimique_web.html"
+            licence:
+              - name: "Citer l'auteur - Pas d’Utilisation Commerciale - Partage dans les Mêmes Conditions"
+                image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc-sa.eu.svg"
           - name: "Cinétique"
             type: "Module"
             volume: "1h"
