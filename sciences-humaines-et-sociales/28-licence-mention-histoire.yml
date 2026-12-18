@@ -435,18 +435,18 @@ years:
               licence:
                 - name: "Citer l'auteur - Pas d’Utilisation Commerciale - Partage dans les Mêmes Conditions"
                   image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc-sa.eu.svg"
-          - name: "Site d’initiation au grec ancien"
-            type: "Cours complet"
-            volume: "15h"
-            url: "https://uoh.fr/ressources/?fiche=a2d5335f-019c-45b4-aa0f-94419e003d75"
-            licence:
+            - name: "Site d’initiation au grec ancien"
+              type: "Cours complet"
+              volume: "15h"
+              url: "https://uoh.fr/ressources/?fiche=a2d5335f-019c-45b4-aa0f-94419e003d75"
+              licence:
               - name: "Citer l'auteur - Pas d’Utilisation Commerciale - Pas de Modification"
                 image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc-nd.eu.svg"
-          - name: "Approche raisonnée de la langue latine"
-            type: "Cours complet"
-            volume: "12h"
-            url: "https://moodle.luniversitenumerique.fr/course/view.php?id=50"
-            licence:
+            - name: "Approche raisonnée de la langue latine"
+              type: "Cours complet"
+              volume: "12h"
+              url: "https://moodle.luniversitenumerique.fr/course/view.php?id=50"
+              licence:
               - name: "Citer l'auteur - Pas d’Utilisation Commerciale"
                 image: "https://luniversitenumerique.fr/cc-licenses/images/badges/by-nc.eu.svg"
       - name: "Langues étrangères"
